@@ -1,0 +1,57 @@
+$colorRed: #e50914;
+$colorRedDark: darken($colorRed, 8%);
+$colorBlack: #121212;
+$colorWhite: #ffffff;
+$colorGray: #2a2a2a;
+$fontMain: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100dvh;
+  background: linear-gradient(135deg, $colorBlack, #1f1f1f);
+  font-family: $fontMain;
+  color: $colorWhite;
+  padding: 2rem;
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+
+  button {
+    background: $colorGray;
+    color: $colorWhite;
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: lighten($colorGray, 5%);
+    }
+  }
+
+  .active {
+    background: $colorRed;
+    box-shadow: 0 4px 12px rgba(229, 9, 20, 0.6);
+  }
+}
+
+.tabContent {
+  width: 100%;
+  max-width: 800px;
+  background: $colorGray;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}

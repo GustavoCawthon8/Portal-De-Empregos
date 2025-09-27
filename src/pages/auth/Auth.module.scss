@@ -1,0 +1,121 @@
+$colorRed: #e50914;
+$colorRedDark: darken($colorRed, 8%);
+$colorBlack: #121212;
+$colorWhite: #ffffff;
+$colorGray: #2a2a2a;
+
+$fontMain: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+  background: linear-gradient(135deg, $colorBlack, #1f1f1f);
+  font-family: $fontMain;
+  padding: 1rem;
+
+  h1 {
+    font-size: 2rem;
+    color: $colorWhite;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+  }
+
+  form {
+    background: $colorGray;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    input {
+      padding: 0.9rem 1rem;
+      border-radius: 6px;
+      border: 1px solid #444;
+      background: #1c1c1c;
+      color: $colorWhite;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+
+      &::placeholder {
+        color: #aaa;
+      }
+
+      &:focus {
+        outline: none;
+        border-color: $colorRed;
+        box-shadow: 0 0 8px rgba(229, 9, 20, 0.5);
+      }
+    }
+
+    button {
+      background: $colorRed;
+      color: $colorWhite;
+      border: none;
+      padding: 1rem;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: $colorRedDark;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 14px rgba(229, 9, 20, 0.6);
+      }
+
+      &:active {
+        transform: scale(0.97);
+      }
+    }
+  }
+
+  .options {
+    margin-top: 1.2rem;
+    color: #bbb;
+    font-size: 0.95rem;
+    text-align: center;
+
+    p {
+      margin: 0;
+
+      span {
+        margin-left: 5px;
+
+        a {
+          color: $colorRed;
+          font-weight: 600;
+          text-decoration: none;
+          transition: color 0.3s ease;
+
+          &:hover {
+            color: $colorWhite;
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    h1 {
+      font-size: 1.6rem;
+    }
+
+    form {
+      padding: 1.5rem;
+    }
+  }
+}
